@@ -1,0 +1,4 @@
+Summary,Deadline,Predicted Priority,Assigned User
+Fix login issue on mobile app,2025-07-01,Low,alice
+Set up CI/CD pipeline for frontend,2025-07-03,Low,charlie
+Refactor NLP pipeline for better accuracy,2025-07-05,High,alice

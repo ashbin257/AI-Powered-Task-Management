@@ -1,0 +1,506 @@
+Issue Key,Summary,Priority,Status,Due Date,Created
+TM-1,Refactor workload balancer,High,Open,,2025-06-27
+TM-2,Design dashboard UI,Medium,Open,,2025-06-27
+TM-3,Implement task classifier,Medium,Open,,2025-06-27
+TM-4,Refactor workload balancer,Low,Open,,2025-06-27
+TM-5,Design dashboard UI,High,Open,,2025-06-27
+TM-6,Set up CI/CD,Low,Open,2025-07-10,2025-06-27
+TM-7,Add Docker support,High,Open,2025-07-10,2025-06-27
+TM-8,Integrate Slack notifications,Low,Open,2025-07-09,2025-06-27
+TM-9,Apply GridSearchCV,High,Open,2025-07-28,2025-06-27
+TM-10,Integrate Slack notifications,Medium,Open,2025-07-12,2025-06-27
+TM-11,Preprocess NLP text,Medium,Open,2025-07-16,2025-06-27
+TM-12,Integrate Slack notifications,Low,Open,2025-07-16,2025-06-27
+TM-13,Configure alerting system,Low,Open,2025-07-06,2025-06-27
+TM-14,Visualize embeddings with t-SNE,Low,Open,2025-07-05,2025-06-27
+TM-15,Create onboarding docs,Low,Open,2025-07-21,2025-06-27
+TM-16,Explain ML pipeline,High,Open,2025-07-25,2025-06-27
+TM-17,Improve mobile UI,Medium,Open,2025-07-12,2025-06-27
+TM-18,Patch memory leak in ML model,High,Open,2025-07-06,2025-06-27
+TM-19,Explore few-shot learning,Medium,Open,2025-07-15,2025-06-27
+TM-20,Patch memory leak in ML model,High,Open,2025-07-28,2025-06-27
+TM-21,Patch memory leak in ML model,High,Open,2025-07-05,2025-06-27
+TM-22,Create onboarding docs,Low,Open,2025-07-21,2025-06-27
+TM-23,Resolve crash on dashboard,Low,Open,2025-07-18,2025-06-27
+TM-24,Visualize embeddings with t-SNE,Medium,Open,2025-07-16,2025-06-27
+TM-25,Create onboarding docs,Medium,Open,2025-07-13,2025-06-27
+TM-26,Create onboarding docs,High,Open,2025-07-16,2025-06-27
+TM-27,Create onboarding docs,High,Open,2025-07-21,2025-06-27
+TM-28,Update dashboard theme,Medium,Open,2025-07-24,2025-06-27
+TM-29,Secure environment variables,Medium,Open,2025-07-21,2025-06-27
+TM-30,Fix login issue,Medium,Open,2025-07-12,2025-06-27
+TM-31,Add comments section,High,Open,2025-07-06,2025-06-27
+TM-32,Add Docker support,High,Open,2025-07-05,2025-06-27
+TM-33,Patch memory leak in ML model,Medium,Open,2025-07-21,2025-06-27
+TM-34,Set up CI/CD,Medium,Open,2025-07-12,2025-06-27
+TM-35,Add user profile page,Low,Open,2025-07-01,2025-06-27
+TM-36,Explain ML pipeline,High,Open,2025-07-22,2025-06-27
+TM-37,Resolve crash on dashboard,Medium,Open,2025-07-17,2025-06-27
+TM-38,Add comments section,High,Open,2025-07-21,2025-06-27
+TM-39,Read paper on task assignment AI,Low,Open,2025-07-07,2025-06-27
+TM-40,Fix spacing issues,Low,Open,2025-07-24,2025-06-27
+TM-41,Explain ML pipeline,High,Open,2025-07-07,2025-06-27
+TM-42,Fix spacing issues,Low,Open,2025-07-18,2025-06-27
+TM-43,Explore few-shot learning,Medium,Open,2025-07-28,2025-06-27
+TM-44,Handle null pointer exception,High,Open,2025-07-28,2025-06-27
+TM-45,Add comments section,Low,Open,2025-07-01,2025-06-27
+TM-46,Explain ML pipeline,Low,Open,2025-07-07,2025-06-27
+TM-47,Update dashboard theme,High,Open,2025-07-09,2025-06-27
+TM-48,Implement task classifier,Medium,Open,2025-07-23,2025-06-27
+TM-49,Add Docker support,Medium,Open,2025-07-14,2025-06-27
+TM-50,Write API guide,Medium,Open,2025-07-09,2025-06-27
+TM-51,Review transformer models,Medium,Open,2025-07-01,2025-06-27
+TM-52,Create onboarding docs,Low,Open,2025-07-07,2025-06-27
+TM-53,Benchmark LLM classifiers,High,Open,2025-07-10,2025-06-27
+TM-54,Configure alerting system,Medium,Open,2025-07-08,2025-06-27
+TM-55,Add Docker support,Medium,Open,2025-07-27,2025-06-27
+TM-56,Fix login issue,High,Open,2025-07-24,2025-06-27
+TM-57,Add setup steps,Medium,Open,2025-07-28,2025-06-27
+TM-58,Benchmark LLM classifiers,High,Open,2025-07-20,2025-06-27
+TM-59,Export tasks to CSV,Low,Open,2025-07-05,2025-06-27
+TM-60,Patch memory leak in ML model,Low,Open,2025-07-05,2025-06-27
+TM-61,Read paper on task assignment AI,High,Open,2025-07-13,2025-06-27
+TM-62,Handle null pointer exception,High,Open,2025-07-23,2025-06-27
+TM-63,Review transformer models,Medium,Open,2025-07-07,2025-06-27
+TM-64,Secure environment variables,High,Open,2025-07-07,2025-06-27
+TM-65,Integrate Slack notifications,Medium,Open,2025-07-21,2025-06-27
+TM-66,Add Docker support,High,Open,2025-07-28,2025-06-27
+TM-67,Preprocess NLP text,Medium,Open,2025-07-19,2025-06-27
+TM-68,Apply GridSearchCV,Low,Open,2025-07-16,2025-06-27
+TM-69,Read paper on task assignment AI,Medium,Open,2025-07-10,2025-06-27
+TM-70,Export tasks to CSV,Medium,Open,2025-07-10,2025-06-27
+TM-71,Add comments section,Low,Open,2025-07-18,2025-06-27
+TM-72,Fix login issue,Low,Open,2025-07-26,2025-06-27
+TM-73,Add user profile page,Medium,Open,2025-07-07,2025-06-27
+TM-74,Explore few-shot learning,Low,Open,2025-07-03,2025-06-27
+TM-75,Add setup steps,Low,Open,2025-07-17,2025-06-27
+TM-76,Add user profile page,Medium,Open,2025-07-26,2025-06-27
+TM-77,Redesign Kanban layout,Medium,Open,2025-07-03,2025-06-27
+TM-78,Add comments section,Low,Open,2025-07-07,2025-06-27
+TM-79,Secure environment variables,Low,Open,2025-07-05,2025-06-27
+TM-80,Patch memory leak in ML model,Medium,Open,2025-07-20,2025-06-27
+TM-81,Review transformer models,High,Open,2025-07-12,2025-06-27
+TM-82,Patch memory leak in ML model,High,Open,2025-07-02,2025-06-27
+TM-83,Update dashboard theme,Low,Open,2025-07-24,2025-06-27
+TM-84,Resolve crash on dashboard,Low,Open,2025-07-07,2025-06-27
+TM-85,Set up CI/CD,High,Open,2025-07-21,2025-06-27
+TM-86,Explain ML pipeline,High,Open,2025-07-02,2025-06-27
+TM-87,Evaluate GPT for task routing,High,Open,2025-07-10,2025-06-27
+TM-88,Explore few-shot learning,High,Open,2025-07-25,2025-06-27
+TM-89,Handle null pointer exception,Low,Open,2025-07-19,2025-06-27
+TM-90,Integrate Slack notifications,Low,Open,2025-07-24,2025-06-27
+TM-91,Improve mobile UI,High,Open,2025-07-26,2025-06-27
+TM-92,Export tasks to CSV,Medium,Open,2025-07-10,2025-06-27
+TM-93,Add comments section,High,Open,2025-07-18,2025-06-27
+TM-94,Fix login issue,High,Open,2025-07-19,2025-06-27
+TM-95,Review transformer models,Medium,Open,2025-07-26,2025-06-27
+TM-96,Add user profile page,Low,Open,2025-07-27,2025-06-27
+TM-97,Visualize embeddings with t-SNE,Medium,Open,2025-07-08,2025-06-27
+TM-98,Optimize build time,Medium,Open,2025-07-05,2025-06-27
+TM-99,Resolve crash on dashboard,Medium,Open,2025-07-03,2025-06-27
+TM-100,Visualize embeddings with t-SNE,Medium,Open,2025-07-17,2025-06-27
+TM-101,Add dark mode,Medium,Open,2025-07-03,2025-06-27
+TM-102,Read paper on task assignment AI,Low,Open,2025-07-04,2025-06-27
+TM-103,Configure alerting system,Medium,Open,2025-07-14,2025-06-27
+TM-104,Fix spacing issues,Medium,Open,2025-07-27,2025-06-27
+TM-105,Fix spacing issues,Low,Open,2025-07-11,2025-06-27
+TM-106,Benchmark LLM classifiers,Medium,Open,2025-07-22,2025-06-27
+TM-107,Add comments section,Low,Open,2025-07-17,2025-06-27
+TM-108,Export tasks to CSV,Medium,Open,2025-07-11,2025-06-27
+TM-109,Resolve crash on dashboard,High,Open,2025-07-22,2025-06-27
+TM-110,Add setup steps,Low,Open,2025-07-04,2025-06-27
+TM-111,Improve mobile UI,High,Open,2025-07-19,2025-06-27
+TM-112,Add comments section,High,Open,2025-07-02,2025-06-27
+TM-113,Preprocess NLP text,Low,Open,2025-07-09,2025-06-27
+TM-114,Fix broken UI in modal,High,Open,2025-07-25,2025-06-27
+TM-115,Extract TF-IDF features,High,Open,2025-07-11,2025-06-27
+TM-116,Fix spacing issues,Low,Open,2025-07-16,2025-06-27
+TM-117,Visualize embeddings with t-SNE,High,Open,2025-07-21,2025-06-27
+TM-118,Add setup steps,Low,Open,2025-07-14,2025-06-27
+TM-119,Explain ML pipeline,Medium,Open,2025-07-21,2025-06-27
+TM-120,Document data schema,Low,Open,2025-07-02,2025-06-27
+TM-121,Create onboarding docs,Medium,Open,2025-07-03,2025-06-27
+TM-122,Resolve crash on dashboard,Low,Open,2025-07-05,2025-06-27
+TM-123,Secure environment variables,Medium,Open,2025-07-12,2025-06-27
+TM-124,Read paper on task assignment AI,High,Open,2025-07-15,2025-06-27
+TM-125,Improve mobile UI,Low,Open,2025-07-18,2025-06-27
+TM-126,Preprocess NLP text,Low,Open,2025-07-04,2025-06-27
+TM-127,Fix spacing issues,Medium,Open,2025-07-26,2025-06-27
+TM-128,Fix spacing issues,Medium,Open,2025-07-11,2025-06-27
+TM-129,Improve mobile UI,Low,Open,2025-07-08,2025-06-27
+TM-130,Visualize embeddings with t-SNE,High,Open,2025-07-24,2025-06-27
+TM-131,Add Docker support,Low,Open,2025-07-20,2025-06-27
+TM-132,Create onboarding docs,High,Open,2025-07-02,2025-06-27
+TM-133,Update dashboard theme,High,Open,2025-07-03,2025-06-27
+TM-134,Handle null pointer exception,Low,Open,2025-07-04,2025-06-27
+TM-135,Preprocess NLP text,Medium,Open,2025-07-15,2025-06-27
+TM-136,Resolve crash on dashboard,Medium,Open,2025-07-18,2025-06-27
+TM-137,Export tasks to CSV,High,Open,2025-07-27,2025-06-27
+TM-138,Write API guide,Medium,Open,2025-07-28,2025-06-27
+TM-139,Write API guide,High,Open,2025-07-19,2025-06-27
+TM-140,Fix login issue,Medium,Open,2025-07-10,2025-06-27
+TM-141,Patch memory leak in ML model,Medium,Open,2025-07-25,2025-06-27
+TM-142,Evaluate GPT for task routing,High,Open,2025-07-28,2025-06-27
+TM-143,Secure environment variables,Medium,Open,2025-07-04,2025-06-27
+TM-144,Visualize embeddings with t-SNE,Low,Open,2025-07-28,2025-06-27
+TM-145,Document data schema,Low,Open,2025-07-06,2025-06-27
+TM-146,Implement task classifier,Medium,Open,2025-07-19,2025-06-27
+TM-147,Benchmark LLM classifiers,High,Open,2025-07-12,2025-06-27
+TM-148,Train XGBoost classifier,Medium,Open,2025-07-17,2025-06-27
+TM-149,Add comments section,Low,Open,2025-07-18,2025-06-27
+TM-150,Add user profile page,Low,Open,2025-07-27,2025-06-27
+TM-151,Patch memory leak in ML model,High,Open,2025-07-28,2025-06-27
+TM-152,Patch memory leak in ML model,High,Open,2025-07-13,2025-06-27
+TM-153,Configure alerting system,Low,Open,2025-07-19,2025-06-27
+TM-154,Handle null pointer exception,Medium,Open,2025-07-07,2025-06-27
+TM-155,Fix spacing issues,Medium,Open,2025-07-18,2025-06-27
+TM-156,Optimize build time,High,Open,2025-07-08,2025-06-27
+TM-157,Visualize embeddings with t-SNE,Low,Open,2025-07-17,2025-06-27
+TM-158,Add user profile page,Medium,Open,2025-07-10,2025-06-27
+TM-159,Evaluate GPT for task routing,Medium,Open,2025-07-23,2025-06-27
+TM-160,Review transformer models,Low,Open,2025-07-16,2025-06-27
+TM-161,Explore few-shot learning,Medium,Open,2025-07-07,2025-06-27
+TM-162,Improve mobile UI,High,Open,2025-07-19,2025-06-27
+TM-163,Document data schema,Low,Open,2025-07-27,2025-06-27
+TM-164,Implement task classifier,Low,Open,2025-07-23,2025-06-27
+TM-165,Evaluate GPT for task routing,High,Open,2025-07-18,2025-06-27
+TM-166,Explore few-shot learning,Medium,Open,2025-07-01,2025-06-27
+TM-167,Evaluate GPT for task routing,Medium,Open,2025-07-28,2025-06-27
+TM-168,Train XGBoost classifier,High,Open,2025-07-20,2025-06-27
+TM-169,Implement task classifier,High,Open,2025-07-27,2025-06-27
+TM-170,Export tasks to CSV,High,Open,2025-07-21,2025-06-27
+TM-171,Train XGBoost classifier,Low,Open,2025-07-19,2025-06-27
+TM-172,Add comments section,High,Open,2025-07-23,2025-06-27
+TM-173,Handle null pointer exception,Low,Open,2025-07-04,2025-06-27
+TM-174,Redesign Kanban layout,High,Open,2025-07-05,2025-06-27
+TM-175,Explain ML pipeline,Low,Open,2025-07-20,2025-06-27
+TM-176,Improve mobile UI,High,Open,2025-07-20,2025-06-27
+TM-177,Read paper on task assignment AI,Medium,Open,2025-07-06,2025-06-27
+TM-178,Add user profile page,Medium,Open,2025-07-27,2025-06-27
+TM-179,Preprocess NLP text,Medium,Open,2025-07-14,2025-06-27
+TM-180,Set up CI/CD,High,Open,2025-07-10,2025-06-27
+TM-181,Redesign Kanban layout,Low,Open,2025-07-22,2025-06-27
+TM-182,Fix login issue,Medium,Open,2025-07-16,2025-06-27
+TM-183,Add dark mode,Medium,Open,2025-07-04,2025-06-27
+TM-184,Visualize embeddings with t-SNE,Medium,Open,2025-07-26,2025-06-27
+TM-185,Evaluate GPT for task routing,Low,Open,2025-07-10,2025-06-27
+TM-186,Set up CI/CD,Medium,Open,2025-07-26,2025-06-27
+TM-187,Implement task classifier,High,Open,2025-07-08,2025-06-27
+TM-188,Implement task classifier,Medium,Open,2025-07-23,2025-06-27
+TM-189,Document data schema,Low,Open,2025-07-06,2025-06-27
+TM-190,Write API guide,Low,Open,2025-07-22,2025-06-27
+TM-191,Explore few-shot learning,Low,Open,2025-07-10,2025-06-27
+TM-192,Integrate Slack notifications,Low,Open,2025-07-26,2025-06-27
+TM-193,Read paper on task assignment AI,Low,Open,2025-07-22,2025-06-27
+TM-194,Add user profile page,High,Open,2025-07-05,2025-06-27
+TM-195,Add setup steps,Low,Open,2025-07-13,2025-06-27
+TM-196,Document data schema,Low,Open,2025-07-03,2025-06-27
+TM-197,Document data schema,Low,Open,2025-07-11,2025-06-27
+TM-198,Train XGBoost classifier,High,Open,2025-07-23,2025-06-27
+TM-199,Extract TF-IDF features,Low,Open,2025-07-14,2025-06-27
+TM-200,Improve mobile UI,Low,Open,2025-07-16,2025-06-27
+TM-201,Patch memory leak in ML model,High,Open,2025-07-08,2025-06-27
+TM-202,Secure environment variables,Medium,Open,2025-07-14,2025-06-27
+TM-203,Benchmark LLM classifiers,Medium,Open,2025-07-14,2025-06-27
+TM-204,Set up CI/CD,Low,Open,2025-07-15,2025-06-27
+TM-205,Fix login issue,Low,Open,2025-07-24,2025-06-27
+TM-206,Fix spacing issues,Medium,Open,2025-07-01,2025-06-27
+TM-207,Create onboarding docs,Low,Open,2025-07-20,2025-06-27
+TM-208,Integrate Slack notifications,High,Open,2025-07-15,2025-06-27
+TM-209,Implement task classifier,High,Open,2025-07-18,2025-06-27
+TM-210,Patch memory leak in ML model,Low,Open,2025-07-16,2025-06-27
+TM-211,Add user profile page,Medium,Open,2025-07-02,2025-06-27
+TM-212,Configure alerting system,Medium,Open,2025-07-15,2025-06-27
+TM-213,Review transformer models,Medium,Open,2025-07-07,2025-06-27
+TM-214,Apply GridSearchCV,Medium,Open,2025-07-22,2025-06-27
+TM-215,Explain ML pipeline,Low,Open,2025-07-24,2025-06-27
+TM-216,Update dashboard theme,Low,Open,2025-07-13,2025-06-27
+TM-217,Redesign Kanban layout,High,Open,2025-07-18,2025-06-27
+TM-218,Redesign Kanban layout,High,Open,2025-07-27,2025-06-27
+TM-219,Explore few-shot learning,High,Open,2025-07-06,2025-06-27
+TM-220,Add dark mode,Low,Open,2025-07-10,2025-06-27
+TM-221,Apply GridSearchCV,Low,Open,2025-07-23,2025-06-27
+TM-222,Review transformer models,Medium,Open,2025-07-24,2025-06-27
+TM-223,Explore few-shot learning,Low,Open,2025-07-16,2025-06-27
+TM-224,Configure alerting system,Low,Open,2025-07-21,2025-06-27
+TM-225,Configure alerting system,Medium,Open,2025-07-24,2025-06-27
+TM-226,Train XGBoost classifier,Medium,Open,2025-07-14,2025-06-27
+TM-227,Apply GridSearchCV,High,Open,2025-07-16,2025-06-27
+TM-228,Add Docker support,Low,Open,2025-07-26,2025-06-27
+TM-229,Write API guide,Low,Open,2025-07-27,2025-06-27
+TM-230,Read paper on task assignment AI,Medium,Open,2025-07-21,2025-06-27
+TM-231,Optimize build time,Medium,Open,2025-07-05,2025-06-27
+TM-232,Resolve crash on dashboard,Medium,Open,2025-07-27,2025-06-27
+TM-233,Write API guide,High,Open,2025-07-18,2025-06-27
+TM-234,Configure alerting system,High,Open,2025-07-11,2025-06-27
+TM-235,Add dark mode,Medium,Open,2025-07-08,2025-06-27
+TM-236,Preprocess NLP text,Low,Open,2025-07-13,2025-06-27
+TM-237,Train XGBoost classifier,High,Open,2025-07-23,2025-06-27
+TM-238,Fix login issue,High,Open,2025-07-26,2025-06-27
+TM-239,Create onboarding docs,Low,Open,2025-07-01,2025-06-27
+TM-240,Read paper on task assignment AI,High,Open,2025-07-28,2025-06-27
+TM-241,Update dashboard theme,Low,Open,2025-07-07,2025-06-27
+TM-242,Add dark mode,Low,Open,2025-07-04,2025-06-27
+TM-243,Add Docker support,High,Open,2025-07-28,2025-06-27
+TM-244,Resolve crash on dashboard,Medium,Open,2025-07-24,2025-06-27
+TM-245,Write API guide,Low,Open,2025-07-17,2025-06-27
+TM-246,Add Docker support,High,Open,2025-07-19,2025-06-27
+TM-247,Explore few-shot learning,Medium,Open,2025-07-24,2025-06-27
+TM-248,Visualize embeddings with t-SNE,Low,Open,2025-07-27,2025-06-27
+TM-249,Update dashboard theme,Low,Open,2025-07-08,2025-06-27
+TM-250,Document data schema,Medium,Open,2025-07-17,2025-06-27
+TM-251,Write API guide,High,Open,2025-07-05,2025-06-27
+TM-252,Configure alerting system,High,Open,2025-07-11,2025-06-27
+TM-253,Preprocess NLP text,Medium,Open,2025-07-05,2025-06-27
+TM-254,Fix spacing issues,Medium,Open,2025-07-26,2025-06-27
+TM-255,Add setup steps,Medium,Open,2025-07-06,2025-06-27
+TM-256,Read paper on task assignment AI,Low,Open,2025-07-19,2025-06-27
+TM-257,Read paper on task assignment AI,Medium,Open,2025-07-10,2025-06-27
+TM-258,Write API guide,High,Open,2025-07-18,2025-06-27
+TM-259,Preprocess NLP text,Medium,Open,2025-07-11,2025-06-27
+TM-260,Patch memory leak in ML model,Low,Open,2025-07-18,2025-06-27
+TM-261,Visualize embeddings with t-SNE,High,Open,2025-07-10,2025-06-27
+TM-262,Explain ML pipeline,High,Open,2025-07-19,2025-06-27
+TM-263,Visualize embeddings with t-SNE,High,Open,2025-07-04,2025-06-27
+TM-264,Implement task classifier,High,Open,2025-07-11,2025-06-27
+TM-265,Integrate Slack notifications,Low,Open,2025-07-17,2025-06-27
+TM-266,Add dark mode,High,Open,2025-07-20,2025-06-27
+TM-267,Read paper on task assignment AI,Medium,Open,2025-07-11,2025-06-27
+TM-268,Evaluate GPT for task routing,High,Open,2025-07-06,2025-06-27
+TM-269,Handle null pointer exception,Low,Open,2025-07-06,2025-06-27
+TM-270,Benchmark LLM classifiers,Low,Open,2025-07-07,2025-06-27
+TM-271,Add setup steps,Medium,Open,2025-07-28,2025-06-27
+TM-272,Optimize build time,Medium,Open,2025-07-19,2025-06-27
+TM-273,Handle null pointer exception,High,Open,2025-07-09,2025-06-27
+TM-274,Implement task classifier,High,Open,2025-07-18,2025-06-27
+TM-275,Explore few-shot learning,Medium,Open,2025-07-14,2025-06-27
+TM-276,Add comments section,High,Open,2025-07-09,2025-06-27
+TM-277,Resolve crash on dashboard,Medium,Open,2025-07-21,2025-06-27
+TM-278,Benchmark LLM classifiers,High,Open,2025-07-23,2025-06-27
+TM-279,Evaluate GPT for task routing,Medium,Open,2025-07-24,2025-06-27
+TM-280,Export tasks to CSV,Low,Open,2025-07-19,2025-06-27
+TM-281,Create onboarding docs,Low,Open,2025-07-24,2025-06-27
+TM-282,Preprocess NLP text,Low,Open,2025-07-05,2025-06-27
+TM-283,Set up CI/CD,High,Open,2025-07-28,2025-06-27
+TM-284,Write API guide,Medium,Open,2025-07-20,2025-06-27
+TM-285,Fix spacing issues,Low,Open,2025-07-23,2025-06-27
+TM-286,Handle null pointer exception,High,Open,2025-07-03,2025-06-27
+TM-287,Fix spacing issues,Low,Open,2025-07-24,2025-06-27
+TM-288,Train XGBoost classifier,Low,Open,2025-07-24,2025-06-27
+TM-289,Redesign Kanban layout,Low,Open,2025-07-06,2025-06-27
+TM-290,Add user profile page,Low,Open,2025-07-15,2025-06-27
+TM-291,Add setup steps,High,Open,2025-07-22,2025-06-27
+TM-292,Add Docker support,High,Open,2025-07-16,2025-06-27
+TM-293,Benchmark LLM classifiers,Low,Open,2025-07-20,2025-06-27
+TM-294,Configure alerting system,Low,Open,2025-07-05,2025-06-27
+TM-295,Secure environment variables,Medium,Open,2025-07-18,2025-06-27
+TM-296,Fix broken UI in modal,Medium,Open,2025-07-12,2025-06-27
+TM-297,Fix broken UI in modal,High,Open,2025-07-26,2025-06-27
+TM-298,Document data schema,Medium,Open,2025-07-04,2025-06-27
+TM-299,Review transformer models,Low,Open,2025-07-14,2025-06-27
+TM-300,Improve mobile UI,Low,Open,2025-07-21,2025-06-27
+TM-301,Add comments section,Medium,Open,2025-07-13,2025-06-27
+TM-302,Patch memory leak in ML model,Medium,Open,2025-07-12,2025-06-27
+TM-303,Fix broken UI in modal,Low,Open,2025-07-13,2025-06-27
+TM-304,Explain ML pipeline,Medium,Open,2025-07-04,2025-06-27
+TM-305,Redesign Kanban layout,High,Open,2025-07-25,2025-06-27
+TM-306,Secure environment variables,High,Open,2025-07-25,2025-06-27
+TM-307,Improve mobile UI,Medium,Open,2025-07-05,2025-06-27
+TM-308,Preprocess NLP text,Medium,Open,2025-07-19,2025-06-27
+TM-309,Review transformer models,Low,Open,2025-07-17,2025-06-27
+TM-310,Implement task classifier,Medium,Open,2025-07-27,2025-06-27
+TM-311,Improve mobile UI,High,Open,2025-07-09,2025-06-27
+TM-312,Apply GridSearchCV,Low,Open,2025-07-28,2025-06-27
+TM-313,Apply GridSearchCV,Medium,Open,2025-07-13,2025-06-27
+TM-314,Redesign Kanban layout,Low,Open,2025-07-10,2025-06-27
+TM-315,Explore few-shot learning,Medium,Open,2025-07-06,2025-06-27
+TM-316,Fix broken UI in modal,Medium,Open,2025-07-07,2025-06-27
+TM-317,Review transformer models,High,Open,2025-07-18,2025-06-27
+TM-318,Preprocess NLP text,Medium,Open,2025-07-20,2025-06-27
+TM-319,Optimize build time,Medium,Open,2025-07-02,2025-06-27
+TM-320,Configure alerting system,High,Open,2025-07-27,2025-06-27
+TM-321,Set up CI/CD,Low,Open,2025-07-14,2025-06-27
+TM-322,Evaluate GPT for task routing,Medium,Open,2025-07-15,2025-06-27
+TM-323,Add user profile page,High,Open,2025-07-22,2025-06-27
+TM-324,Redesign Kanban layout,Low,Open,2025-07-16,2025-06-27
+TM-325,Explain ML pipeline,Low,Open,2025-07-08,2025-06-27
+TM-326,Optimize build time,Low,Open,2025-07-05,2025-06-27
+TM-327,Add setup steps,High,Open,2025-07-17,2025-06-27
+TM-328,Improve mobile UI,Medium,Open,2025-07-08,2025-06-27
+TM-329,Fix login issue,Low,Open,2025-07-01,2025-06-27
+TM-330,Preprocess NLP text,Medium,Open,2025-07-06,2025-06-27
+TM-331,Implement task classifier,Medium,Open,2025-07-07,2025-06-27
+TM-332,Configure alerting system,Low,Open,2025-07-25,2025-06-27
+TM-333,Resolve crash on dashboard,Low,Open,2025-07-20,2025-06-27
+TM-334,Explain ML pipeline,Medium,Open,2025-07-18,2025-06-27
+TM-335,Add comments section,Medium,Open,2025-07-04,2025-06-27
+TM-336,Benchmark LLM classifiers,Medium,Open,2025-07-03,2025-06-27
+TM-337,Secure environment variables,High,Open,2025-07-06,2025-06-27
+TM-338,Apply GridSearchCV,Medium,Open,2025-07-12,2025-06-27
+TM-339,Review transformer models,High,Open,2025-07-03,2025-06-27
+TM-340,Patch memory leak in ML model,High,Open,2025-07-10,2025-06-27
+TM-341,Fix broken UI in modal,Low,Open,2025-07-19,2025-06-27
+TM-342,Secure environment variables,Low,Open,2025-07-11,2025-06-27
+TM-343,Explain ML pipeline,Medium,Open,2025-07-02,2025-06-27
+TM-344,Review transformer models,Low,Open,2025-07-24,2025-06-27
+TM-345,Secure environment variables,Medium,Open,2025-07-04,2025-06-27
+TM-346,Update dashboard theme,High,Open,2025-07-25,2025-06-27
+TM-347,Set up CI/CD,Medium,Open,2025-07-03,2025-06-27
+TM-348,Improve mobile UI,Low,Open,2025-07-19,2025-06-27
+TM-349,Handle null pointer exception,Low,Open,2025-07-13,2025-06-27
+TM-350,Explore few-shot learning,High,Open,2025-07-13,2025-06-27
+TM-351,Create onboarding docs,Low,Open,2025-07-05,2025-06-27
+TM-352,Evaluate GPT for task routing,Medium,Open,2025-07-05,2025-06-27
+TM-353,Write API guide,High,Open,2025-07-10,2025-06-27
+TM-354,Extract TF-IDF features,High,Open,2025-07-15,2025-06-27
+TM-355,Patch memory leak in ML model,High,Open,2025-07-01,2025-06-27
+TM-356,Visualize embeddings with t-SNE,High,Open,2025-07-20,2025-06-27
+TM-357,Add setup steps,High,Open,2025-07-12,2025-06-27
+TM-358,Resolve crash on dashboard,High,Open,2025-07-26,2025-06-27
+TM-359,Patch memory leak in ML model,High,Open,2025-07-25,2025-06-27
+TM-360,Explore few-shot learning,Low,Open,2025-07-19,2025-06-27
+TM-361,Read paper on task assignment AI,High,Open,2025-07-20,2025-06-27
+TM-362,Add user profile page,Medium,Open,2025-07-06,2025-06-27
+TM-363,Add Docker support,High,Open,2025-07-15,2025-06-27
+TM-364,Benchmark LLM classifiers,Low,Open,2025-07-10,2025-06-27
+TM-365,Benchmark LLM classifiers,Low,Open,2025-07-08,2025-06-27
+TM-366,Benchmark LLM classifiers,Medium,Open,2025-07-13,2025-06-27
+TM-367,Optimize build time,Low,Open,2025-07-25,2025-06-27
+TM-368,Read paper on task assignment AI,High,Open,2025-07-18,2025-06-27
+TM-369,Document data schema,High,Open,2025-07-24,2025-06-27
+TM-370,Review transformer models,Medium,Open,2025-07-05,2025-06-27
+TM-371,Write API guide,High,Open,2025-07-13,2025-06-27
+TM-372,Handle null pointer exception,Medium,Open,2025-07-27,2025-06-27
+TM-373,Add Docker support,High,Open,2025-07-21,2025-06-27
+TM-374,Write API guide,High,Open,2025-07-23,2025-06-27
+TM-375,Fix spacing issues,Low,Open,2025-07-25,2025-06-27
+TM-376,Create onboarding docs,Low,Open,2025-07-02,2025-06-27
+TM-377,Preprocess NLP text,Low,Open,2025-07-21,2025-06-27
+TM-378,Redesign Kanban layout,Low,Open,2025-07-20,2025-06-27
+TM-379,Improve mobile UI,Low,Open,2025-07-27,2025-06-27
+TM-380,Update dashboard theme,Medium,Open,2025-07-26,2025-06-27
+TM-381,Benchmark LLM classifiers,Low,Open,2025-07-04,2025-06-27
+TM-382,Secure environment variables,High,Open,2025-07-04,2025-06-27
+TM-383,Preprocess NLP text,Low,Open,2025-07-26,2025-06-27
+TM-384,Review transformer models,High,Open,2025-07-15,2025-06-27
+TM-385,Secure environment variables,Medium,Open,2025-07-22,2025-06-27
+TM-386,Visualize embeddings with t-SNE,Low,Open,2025-07-02,2025-06-27
+TM-387,Set up CI/CD,Medium,Open,2025-07-22,2025-06-27
+TM-388,Read paper on task assignment AI,Low,Open,2025-07-11,2025-06-27
+TM-389,Add Docker support,Low,Open,2025-07-09,2025-06-27
+TM-390,Add user profile page,Low,Open,2025-07-16,2025-06-27
+TM-391,Redesign Kanban layout,High,Open,2025-07-18,2025-06-27
+TM-392,Export tasks to CSV,High,Open,2025-07-15,2025-06-27
+TM-393,Fix login issue,Low,Open,2025-07-23,2025-06-27
+TM-394,Evaluate GPT for task routing,High,Open,2025-07-03,2025-06-27
+TM-395,Explore few-shot learning,Medium,Open,2025-07-21,2025-06-27
+TM-396,Resolve crash on dashboard,Medium,Open,2025-07-08,2025-06-27
+TM-397,Fix spacing issues,High,Open,2025-07-20,2025-06-27
+TM-398,Create onboarding docs,Low,Open,2025-07-27,2025-06-27
+TM-399,Fix login issue,Low,Open,2025-07-10,2025-06-27
+TM-400,Preprocess NLP text,Low,Open,2025-07-07,2025-06-27
+TM-401,Configure alerting system,Medium,Open,2025-07-27,2025-06-27
+TM-402,Apply GridSearchCV,Medium,Open,2025-07-21,2025-06-27
+TM-403,Configure alerting system,Low,Open,2025-07-20,2025-06-27
+TM-404,Review transformer models,High,Open,2025-07-19,2025-06-27
+TM-405,Extract TF-IDF features,Medium,Open,2025-07-08,2025-06-27
+TM-406,Add comments section,High,Open,2025-07-09,2025-06-27
+TM-407,Handle null pointer exception,High,Open,2025-07-08,2025-06-27
+TM-408,Add user profile page,Low,Open,2025-07-20,2025-06-27
+TM-409,Add dark mode,Low,Open,2025-07-10,2025-06-27
+TM-410,Extract TF-IDF features,High,Open,2025-07-08,2025-06-27
+TM-411,Set up CI/CD,Medium,Open,2025-07-05,2025-06-27
+TM-412,Explore few-shot learning,Medium,Open,2025-07-28,2025-06-27
+TM-413,Redesign Kanban layout,Medium,Open,2025-07-24,2025-06-27
+TM-414,Add dark mode,High,Open,2025-07-21,2025-06-27
+TM-415,Benchmark LLM classifiers,High,Open,2025-07-14,2025-06-27
+TM-416,Configure alerting system,Medium,Open,2025-07-10,2025-06-27
+TM-417,Extract TF-IDF features,Medium,Open,2025-07-24,2025-06-27
+TM-418,Add setup steps,High,Open,2025-07-21,2025-06-27
+TM-419,Add user profile page,Low,Open,2025-07-09,2025-06-27
+TM-420,Fix login issue,Low,Open,2025-07-21,2025-06-27
+TM-421,Add setup steps,Low,Open,2025-07-04,2025-06-27
+TM-422,Export tasks to CSV,Low,Open,2025-07-26,2025-06-27
+TM-423,Review transformer models,Medium,Open,2025-07-12,2025-06-27
+TM-424,Read paper on task assignment AI,High,Open,2025-07-02,2025-06-27
+TM-425,Optimize build time,Low,Open,2025-07-27,2025-06-27
+TM-426,Explain ML pipeline,High,Open,2025-07-08,2025-06-27
+TM-427,Integrate Slack notifications,Low,Open,2025-07-12,2025-06-27
+TM-428,Fix login issue,Medium,Open,2025-07-02,2025-06-27
+TM-429,Add setup steps,High,Open,2025-07-07,2025-06-27
+TM-430,Patch memory leak in ML model,High,Open,2025-07-18,2025-06-27
+TM-431,Integrate Slack notifications,Medium,Open,2025-07-06,2025-06-27
+TM-432,Add dark mode,Medium,Open,2025-07-09,2025-06-27
+TM-433,Benchmark LLM classifiers,Low,Open,2025-07-08,2025-06-27
+TM-434,Apply GridSearchCV,Medium,Open,2025-07-06,2025-06-27
+TM-435,Redesign Kanban layout,High,Open,2025-07-23,2025-06-27
+TM-436,Implement task classifier,High,Open,2025-07-02,2025-06-27
+TM-437,Add Docker support,Low,Open,2025-07-05,2025-06-27
+TM-438,Add user profile page,Low,Open,2025-07-24,2025-06-27
+TM-439,Add comments section,Low,Open,2025-07-25,2025-06-27
+TM-440,Fix spacing issues,High,Open,2025-07-11,2025-06-27
+TM-441,Create onboarding docs,High,Open,2025-07-11,2025-06-27
+TM-442,Add setup steps,Low,Open,2025-07-03,2025-06-27
+TM-443,Document data schema,Low,Open,2025-07-14,2025-06-27
+TM-444,Review transformer models,High,Open,2025-07-15,2025-06-27
+TM-445,Secure environment variables,High,Open,2025-07-23,2025-06-27
+TM-446,Add comments section,Medium,Open,2025-07-23,2025-06-27
+TM-447,Patch memory leak in ML model,High,Open,2025-07-23,2025-06-27
+TM-448,Review transformer models,Medium,Open,2025-07-08,2025-06-27
+TM-449,Improve mobile UI,High,Open,2025-07-11,2025-06-27
+TM-450,Secure environment variables,High,Open,2025-07-17,2025-06-27
+TM-451,Set up CI/CD,Low,Open,2025-07-09,2025-06-27
+TM-452,Create onboarding docs,Medium,Open,2025-07-01,2025-06-27
+TM-453,Visualize embeddings with t-SNE,Low,Open,2025-07-10,2025-06-27
+TM-454,Improve mobile UI,Low,Open,2025-07-07,2025-06-27
+TM-455,Add comments section,Medium,Open,2025-07-15,2025-06-27
+TM-456,Create onboarding docs,Low,Open,2025-07-08,2025-06-27
+TM-457,Extract TF-IDF features,Low,Open,2025-07-12,2025-06-27
+TM-458,Document data schema,Medium,Open,2025-07-15,2025-06-27
+TM-459,Add comments section,Low,Open,2025-07-27,2025-06-27
+TM-460,Redesign Kanban layout,High,Open,2025-07-16,2025-06-27
+TM-461,Add dark mode,High,Open,2025-07-18,2025-06-27
+TM-462,Update dashboard theme,Medium,Open,2025-07-25,2025-06-27
+TM-463,Set up CI/CD,High,Open,2025-07-02,2025-06-27
+TM-464,Review transformer models,High,Open,2025-07-07,2025-06-27
+TM-465,Resolve crash on dashboard,High,Open,2025-07-07,2025-06-27
+TM-466,Optimize build time,High,Open,2025-07-24,2025-06-27
+TM-467,Implement task classifier,High,Open,2025-07-22,2025-06-27
+TM-468,Add comments section,High,Open,2025-07-05,2025-06-27
+TM-469,Write API guide,High,Open,2025-07-22,2025-06-27
+TM-470,Set up CI/CD,Medium,Open,2025-07-25,2025-06-27
+TM-471,Export tasks to CSV,High,Open,2025-07-20,2025-06-27
+TM-472,Preprocess NLP text,Medium,Open,2025-07-21,2025-06-27
+TM-473,Add user profile page,Medium,Open,2025-07-20,2025-06-27
+TM-474,Visualize embeddings with t-SNE,Low,Open,2025-07-03,2025-06-27
+TM-475,Visualize embeddings with t-SNE,High,Open,2025-07-04,2025-06-27
+TM-476,Fix spacing issues,Medium,Open,2025-07-20,2025-06-27
+TM-477,Train XGBoost classifier,Low,Open,2025-07-12,2025-06-27
+TM-478,Update dashboard theme,Low,Open,2025-07-09,2025-06-27
+TM-479,Add setup steps,Low,Open,2025-07-18,2025-06-27
+TM-480,Train XGBoost classifier,Low,Open,2025-07-10,2025-06-27
+TM-481,Integrate Slack notifications,High,Open,2025-07-16,2025-06-27
+TM-482,Train XGBoost classifier,Medium,Open,2025-07-16,2025-06-27
+TM-483,Set up CI/CD,Medium,Open,2025-07-05,2025-06-27
+TM-484,Document data schema,Low,Open,2025-07-15,2025-06-27
+TM-485,Configure alerting system,High,Open,2025-07-22,2025-06-27
+TM-486,Handle null pointer exception,Medium,Open,2025-07-05,2025-06-27
+TM-487,Evaluate GPT for task routing,Low,Open,2025-07-28,2025-06-27
+TM-488,Secure environment variables,Medium,Open,2025-07-05,2025-06-27
+TM-489,Add dark mode,Medium,Open,2025-07-26,2025-06-27
+TM-490,Write API guide,Low,Open,2025-07-10,2025-06-27
+TM-491,Add comments section,Low,Open,2025-07-04,2025-06-27
+TM-492,Set up CI/CD,Low,Open,2025-07-04,2025-06-27
+TM-493,Set up CI/CD,Low,Open,2025-07-18,2025-06-27
+TM-494,Fix broken UI in modal,Low,Open,2025-07-04,2025-06-27
+TM-495,Redesign Kanban layout,High,Open,2025-07-24,2025-06-27
+TM-496,Document data schema,High,Open,2025-07-18,2025-06-27
+TM-497,Update dashboard theme,Low,Open,2025-07-09,2025-06-27
+TM-498,Explain ML pipeline,Medium,Open,2025-07-04,2025-06-27
+TM-499,Add Docker support,High,Open,2025-07-13,2025-06-27
+TM-500,Add user profile page,Low,Open,2025-07-26,2025-06-27
+TM-501,Evaluate GPT for task routing,High,Open,2025-07-08,2025-06-27
+TM-502,Add Docker support,High,Open,2025-07-25,2025-06-27
+TM-503,Integrate Slack notifications,Medium,Open,2025-07-07,2025-06-27
+TM-504,Evaluate GPT for task routing,Medium,Open,2025-07-08,2025-06-27
+TM-505,Set up CI/CD,High,Open,2025-07-08,2025-06-27
